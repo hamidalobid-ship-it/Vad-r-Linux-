@@ -1,0 +1,85 @@
+
+.inconsolata-<uniquifier>{
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+body {
+    background-color: #374151;
+    text-color:#22C55E;
+    font-family: "Inconsolata", monospace;
+}
+
+.nn1 { 
+    position: sticky;
+    top:0;
+    box-shadow:10px 6px 8px black;
+    background-color: #111827;
+    text-align: center;
+    border: solid 6px #111827;
+    border-radius: 6px;
+    padding: 10px;
+}
+
+a:link, a:visited { 
+     box-shadow:5px 6px 10px black;
+    background-color: #22C55E;
+    color: black;
+    border: 2px solid #25343F;
+    padding: 5px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 7px;
+}
+
+a:hover, a:active {
+     box-shadow:10px 6px 8px black;
+    background-color: darkblue;color: #22C55E;
+    transition-duration:300ms;
+    transform:scale(1.05);
+transition:300ms;
+}
+.pp {
+    text-shadow:20px 10px 10px black;
+     box-shadow:10px 6px 8px black;
+    background-color: #111827;
+    text-align:left;
+    border: solid 2px #111827;
+    border-radius: 6px;
+    padding: 50px;
+    margin:  60px;
+    color:#22C55E;}
+   
+#rob1,#rob,#rob2,#rob3,#rob11,#rob22,#hh,#hh2,#hh3{
+     box-shadow:10px 6px 8px black;
+    background-color: #111827;
+    text-align: center;
+    border: solid 2px #111827;
+    border-radius: 6px;
+    padding: 10px;
+    padding-left:5px;
+    margin:50px;
+    color:#22C55E;}
+img{
+    float: right;
+width: 55px;
+}
+img:hover{
+transform:scale(1.04);
+transition:300ms;
+
+}
+#im,img{
+   float: right;
+width: 55px;
+
+}
+#bil{background-color: #22C55E;
+border-radius: 20px;
+width: 40px;
+}
+
